@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1500" viewBox="0 0 1400 1500">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2f3a45"/>
+    </marker>
+    <style>
+      .bg { fill: #ffffff; }
+      .box { fill: #f7fbff; stroke: #2d6f9f; stroke-width: 2; rx: 8; }
+      .milestone { fill: #fff7e6; stroke: #b36b00; stroke-width: 2; rx: 8; }
+      .test { fill: #f4fff6; stroke: #35864b; stroke-width: 2; rx: 8; }
+      .final { fill: #fff3f3; stroke: #a43d3d; stroke-width: 2; rx: 8; }
+      .line { fill: none; stroke: #2f3a45; stroke-width: 2.2; marker-end: url(#arrow); }
+      .join { fill: none; stroke: #2f3a45; stroke-width: 2.2; }
+      .label { font-family: "Microsoft JhengHei", "Noto Sans TC", Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #1f2933; text-anchor: middle; }
+      .date { font-family: "Microsoft JhengHei", "Noto Sans TC", Arial, sans-serif; font-size: 16px; fill: #52616f; text-anchor: middle; }
+      .title { font-family: "Microsoft JhengHei", "Noto Sans TC", Arial, sans-serif; font-size: 30px; font-weight: 800; fill: #1f2933; text-anchor: middle; }
+      .section { font-family: "Microsoft JhengHei", "Noto Sans TC", Arial, sans-serif; font-size: 15px; fill: #6b7280; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1400" height="1500"/>
+  <text class="title" x="700" y="48">KF-2 翻新專案流程圖</text>
+
+  <g id="nodes">
+    <rect class="milestone" x="590" y="80" width="220" height="76"/>
+    <text class="label" x="700" y="111">接收</text>
+    <text class="date" x="700" y="136">2026/1/28</text>
+
+    <rect class="box" x="260" y="230" width="240" height="76"/>
+    <text class="label" x="380" y="261">拆卸發電機</text>
+    <text class="date" x="380" y="286">2026/2/9 - 2026/2/11</text>
+
+    <rect class="box" x="900" y="230" width="240" height="76"/>
+    <text class="label" x="1020" y="261">拆卸模組</text>
+    <text class="date" x="1020" y="286">2026/2/23 - 2026/3/3</text>
+
+    <rect class="box" x="260" y="380" width="240" height="76"/>
+    <text class="label" x="380" y="411">發電機翻新</text>
+    <text class="date" x="380" y="436">2026/3/1 - 2026/10/31</text>
+
+    <rect class="box" x="900" y="380" width="240" height="76"/>
+    <text class="label" x="1020" y="411">車廂分離</text>
+    <text class="date" x="1020" y="436">2026/3/3 - 2026/3/4</text>
+
+    <rect class="box" x="560" y="550" width="220" height="76"/>
+    <text class="label" x="670" y="581">製作線材</text>
+    <text class="date" x="670" y="606">2026/3/4 - 2026/4/4</text>
+
+    <rect class="box" x="840" y="550" width="220" height="76"/>
+    <text class="label" x="950" y="581">製作水管</text>
+    <text class="date" x="950" y="606">2026/3/4 - 2026/5/4</text>
+
+    <rect class="box" x="1120" y="550" width="220" height="76"/>
+    <text class="label" x="1230" y="581">環控翻新作業</text>
+    <text class="date" x="1230" y="606">2026/3/4 - 2026/6/1</text>
+
+    <rect class="box" x="900" y="720" width="240" height="76"/>
+    <text class="label" x="1020" y="751">模組組裝作業</text>
+    <text class="date" x="1020" y="776">2026/7/1 - 2026/7/30</text>
+
+    <rect class="box" x="900" y="870" width="240" height="76"/>
+    <text class="label" x="1020" y="901">導波管構改作業</text>
+    <text class="date" x="1020" y="926">2026/7/1 - 2026/7/31</text>
+
+    <rect class="test" x="885" y="1020" width="270" height="76"/>
+    <text class="label" x="1020" y="1051">QC 介電及功能測試</text>
+    <text class="date" x="1020" y="1076">2026/7/13 - 2026/7/31</text>
+
+    <rect class="test" x="885" y="1170" width="270" height="76"/>
+    <text class="label" x="1020" y="1201">發射機單機測試</text>
+    <text class="date" x="1020" y="1226">2026/8/1 - 2026/9/1</text>
+
+    <rect class="box" x="885" y="1320" width="270" height="76"/>
+    <text class="label" x="1020" y="1351">運回飛勤場</text>
+    <text class="date" x="1020" y="1376">2026/9/26 - 2026/9/28</text>
+
+    <rect class="test" x="565" y="1170" width="270" height="76"/>
+    <text class="label" x="700" y="1201">全系統聯測（使用市電）</text>
+    <text class="date" x="700" y="1226">2026/9/29 - 2026/10/14</text>
+
+    <rect class="test" x="245" y="1170" width="270" height="76"/>
+    <text class="label" x="380" y="1201">SICO-72 小時驗測</text>
+    <text class="date" x="380" y="1226">2026/11/9 - 2026/11/20</text>
+
+    <rect class="final" x="245" y="1320" width="270" height="76"/>
+    <text class="label" x="380" y="1351">連隊接裝作業</text>
+    <text class="date" x="380" y="1376">2026/12/21</text>
+  </g>
+
+  <g id="arrows">
+    <path class="join" d="M 700 156 L 700 190"/>
+    <path class="join" d="M 380 190 L 1020 190"/>
+    <path class="line" d="M 380 190 L 380 230"/>
+    <path class="line" d="M 1020 190 L 1020 230"/>
+
+    <path class="line" d="M 380 306 L 380 380"/>
+    <path class="line" d="M 1020 306 L 1020 380"/>
+
+    <path class="join" d="M 1020 456 L 1020 500"/>
+    <path class="join" d="M 670 500 L 1230 500"/>
+    <path class="line" d="M 670 500 L 670 550"/>
+    <path class="line" d="M 950 500 L 950 550"/>
+    <path class="line" d="M 1230 500 L 1230 550"/>
+
+    <path class="join" d="M 670 626 L 670 675"/>
+    <path class="join" d="M 950 626 L 950 675"/>
+    <path class="join" d="M 1230 626 L 1230 675"/>
+    <path class="join" d="M 670 675 L 1230 675"/>
+    <path class="line" d="M 1020 675 L 1020 720"/>
+
+    <path class="line" d="M 1020 796 L 1020 870"/>
+    <path class="line" d="M 1020 946 L 1020 1020"/>
+    <path class="line" d="M 1020 1096 L 1020 1170"/>
+    <path class="line" d="M 1020 1246 L 1020 1320"/>
+
+    <path class="join" d="M 1020 1396 L 1020 1430"/>
+    <path class="join" d="M 700 1430 L 1020 1430"/>
+    <path class="line" d="M 700 1430 L 700 1246"/>
+
+    <path class="join" d="M 700 1170 L 700 1130"/>
+    <path class="join" d="M 380 456 L 380 1130"/>
+    <path class="join" d="M 380 1130 L 700 1130"/>
+    <path class="line" d="M 380 1130 L 380 1170"/>
+
+    <path class="line" d="M 380 1246 L 380 1320"/>
+  </g>
+</svg>
